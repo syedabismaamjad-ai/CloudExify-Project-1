@@ -1,0 +1,7 @@
+2,edwf,1200.0,Food
+5,uber,300.0,Transport
+7,car,600.0,Transport
+10,truck,3000.0,Transport
+11,Books,1000.0,Other
+12,songlist,200.0,Other
+13,shirt,200.0,Shopping
